@@ -1,0 +1,105 @@
+.voice-panel {
+  position: fixed;
+  right: clamp(0.85rem, 2vw, 1.6rem);
+  bottom: clamp(0.85rem, 2vw, 1.6rem);
+  width: min(92vw, 22rem);
+  z-index: 30;
+  padding: 0.95rem 1rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: linear-gradient(130deg, rgba(16, 19, 31, 0.62), rgba(8, 10, 18, 0.46));
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
+  color: rgba(255, 255, 255, 0.93);
+}
+
+.voice-panel__header {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.voice-dot {
+  width: 0.62rem;
+  height: 0.62rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.5);
+  transition: all 220ms ease;
+}
+
+.voice-dot[data-active='true'] {
+  background: #34d399;
+  box-shadow: 0 0 0 7px rgba(52, 211, 153, 0.16);
+}
+
+.voice-title {
+  margin: 0;
+  font-size: 0.86rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.voice-status,
+.voice-command,
+.voice-fallback,
+.voice-error {
+  margin: 0.6rem 0 0;
+  font-size: 0.88rem;
+  line-height: 1.35;
+}
+
+.voice-command {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.voice-fallback {
+  color: #fbbf24;
+}
+
+.voice-error {
+  color: #fda4af;
+}
+
+.voice-actions {
+  display: flex;
+  gap: 0.55rem;
+  margin-top: 0.8rem;
+}
+
+.voice-btn {
+  flex: 1;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  border-radius: 0.68rem;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 0.55rem 0.75rem;
+  cursor: pointer;
+  transition: all 180ms ease;
+}
+
+.voice-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.22);
+  transform: translateY(-1px);
+}
+
+.voice-btn:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.voice-btn--ghost {
+  background: rgba(10, 11, 19, 0.45);
+}
+
+@media (max-width: 640px) {
+  .voice-panel {
+    width: calc(100vw - 1.25rem);
+    right: 0.625rem;
+    bottom: 0.625rem;
+  }
+}
