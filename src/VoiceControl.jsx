@@ -1,16 +1,17 @@
 import { useEffect, useMemo, useRef } from 'react'
 
 const SECTION_COMMANDS = {
-  hero: ['hero', 'zero', 'everthing', 'everything'],
-  story: ['story', 'before'],
-  realization: ['realization', 'realisation', 'time'],
-  attention: ['distractions', 'distraction'],
-  message: ['message', "don't", 'dont'],
+  hero: ['hero', 'zero', 'everthing', 'everything', 'ever thing', 'everthing section', 'everything section'],
+  pepTalk: ['comon', 'come on', 'common', 'izzatillo', 'you can do it', 'pep talk'],
+  nobody: ['nobody', 'no body', 'nobody section'],
+  story: ['story', 'before', 'before section', 'be for'],
+  realization: ['realization', 'realisation', 'time', 'time section'],
+  attention: ['distractions', 'distraction', 'distractions section'],
+  message: ['message', "don't", 'dont', 'don t', "don't section"],
   main: ['main', 'main quote', 'if', 'if section'],
-  secondQuote: ['second quote', 'second quotes', 'quote two', 'second coat', 'quote second', '2nd quote', 'attetion', 'attention'],
-  final: ['final', 'choose'],
-  nobody: ['nobody'],
-  thanks: ['thanks', 'thank you', 'thank'],
+  secondQuote: ['second quote', 'second quotes', 'quote two', 'second coat', 'quote second', '2nd quote', 'attetion', 'attention', 'at tention', 'attetion section', 'attention section'],
+  final: ['final', 'choose', 'choose section'],
+  thanks: ['thanks', 'thank you', 'thank', 'thanks section'],
 }
 
 function normalizeTranscript(text) {
@@ -118,6 +119,8 @@ export default function VoiceControl({ sectionSelector = '.story-section', enabl
           ? 'main-quote'
           : sectionKey === 'secondQuote'
             ? 'second-quote'
+            : sectionKey === 'pepTalk'
+              ? 'pep-talk'
             : sectionKey
         scrollToSectionById(targetSectionId, sectionSelector)
       }

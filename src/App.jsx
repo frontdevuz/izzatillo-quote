@@ -19,6 +19,8 @@ function App() {
       heroTitle: 'Everything begins with family.',
       heroSub: 'You are the mirror of the family you come from: its love, its fears, its unfinished sentences.',
       heroQuote: 'Identity is inherited before it is chosen.',
+      pepTalkKicker: 'comon',
+      pepTalkQuote: 'Izzatillo, come on, you can do it. Every day, I say this to myself.',
       heroAuthor: 'Davlatov Izzatillo',
       storyKicker: 'before',
       storyTitle: 'Before eighteen, I believed time was endless.',
@@ -65,6 +67,8 @@ function App() {
       heroTitle: 'Hammasi oiladan boshlanadi.',
       heroSub: 'Siz — kelib chiqqan oilangizning oynasisiz: mehri, qo‘rquvi va tugallanmagan gaplari bilan.',
       heroQuote: 'Shaxsiyat avval meros bo‘ladi, keyin tanlanadi.',
+      pepTalkKicker: 'comon',
+      pepTalkQuote: 'Izzatillo, come on, you can do it. Every day, I say this to myself.',
       heroAuthor: 'Davlatov Izzatillo',
       storyKicker: 'before',
       storyTitle: 'O‘n sakkiz yoshgacha vaqt cheksizdek tuyulardi.',
@@ -148,6 +152,15 @@ function App() {
           <h1 className="headline hero-headline">{t.heroTitle}</h1>
           <p className="subheadline">{t.heroSub}</p>
           <p className="quote pull-quote">{t.heroQuote}</p>
+        </div>
+      </motion.section>
+
+      <motion.section id="pep-talk" data-section="pep-talk" className="story-section" {...motionProps}>
+        <div className="simple-bg" />
+        <div className="noise-layer" />
+        <div className="content center">
+          <p className="kicker">{t.pepTalkKicker}</p>
+          <p className="quote pull-quote">{t.pepTalkQuote}</p>
         </div>
       </motion.section>
 
